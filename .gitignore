@@ -1,0 +1,10 @@
+# environment variables
+.env
+.env.*
+
+#log files
+*.log
+
+#temporary files
+*.tmp
+*.temp
