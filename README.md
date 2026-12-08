@@ -12,6 +12,7 @@ workflows used in real-world DevOps environments.
 - Git Revert and Reset
 - Git Stash
 - Git Tags
+- Git Squash
 - GitHub Pull Requests
 
 ## Author
