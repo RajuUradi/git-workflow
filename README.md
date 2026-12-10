@@ -13,6 +13,7 @@ workflows used in real-world DevOps environments.
 - Git Stash
 - Git Tags
 - Git Squash
+- Git diff
 - GitHub Pull Requests
 
 ## Author
