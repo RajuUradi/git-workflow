@@ -1,4 +1,4 @@
-# DevOps GitHub Collaboration Project
+# DevOps GitHub  Project
 
 ## About
 
